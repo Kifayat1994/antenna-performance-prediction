@@ -28,8 +28,6 @@ prediction of microstrip patch antenna performance.
 - Optuna
 - SHAP
 - Matplotlib
-- 
+- Seaborn
 
-## Availability
-This repository is currently private during manuscript
-review and is not publicly accessible.
+
